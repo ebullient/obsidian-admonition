@@ -41,7 +41,7 @@
     "auto-changelog": "^2.7.0",
     "esbuild": "^0.28.2",
     "esbuild-sass-plugin": "^3.3.1",
-    "eslint-plugin-obsidianmd": "^0.4.2",
+    "eslint-plugin-obsidianmd": "^0.6.0",
     "sass-embedded": "^1.106.1",
     "monkey-around": "^3.0.0",
     "obsidian": "^1.14.4",
