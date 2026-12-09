@@ -5,6 +5,12 @@ export default {
     "heading.admonitions-callouts": "Admonitions & Callouts",
 
     // --- Export / Import ---
+    "export-css.name": "将自定义类型导出为 CSS",
+    "export-css.desc": "将自定义标注类型导出为 CSS 代码片段。",
+    "export-json.name": "将自定义类型导出为 JSON",
+    "export-json.desc": "选择要导出的自定义类型，将其保存为 JSON 文件后即可与他人分享。",
+    "use-snippet.name": "对自定义标注使用 CSS 代码片段",
+    "use-snippet.desc": "启用后，Admonitions 会通过维护 CSS 代码片段来启用自定义标注类型。要在弹出窗口中正确显示这些标注，需要开启此选项。",
     "add-new.name": "新增",
     "import.name": "导入 Admonition",
     "import.desc": "从 JSON 定义导入 admonitions。",
