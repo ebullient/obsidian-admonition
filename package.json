@@ -36,7 +36,7 @@
     "@popperjs/core": "^2.11.8",
     "@biomejs/biome": "2.6.8",
     "@primer/octicons": "^19.42.0",
-    "@types/node": "^26.6.5",
+    "@types/node": "^26.6.6",
     "@typescript-eslint/parser": "^8.71.2",
     "auto-changelog": "^2.7.0",
     "esbuild": "^0.28.2",
