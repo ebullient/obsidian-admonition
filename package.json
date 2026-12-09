@@ -49,6 +49,7 @@
     "typescript": "^6.0.3"
   },
   "overrides": {
+    "minimatch": "11.0.10",
     "moment": "2.31.0"
   }
 }
