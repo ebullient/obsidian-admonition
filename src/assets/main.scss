@@ -207,7 +207,6 @@
     display: grid;
     grid-template-columns: 1fr auto;
     grid-template-rows: 1fr 1fr;
-    /* biome-ignore lint/correctness/noInvalidGridAreas: false positive, both rows have 2 cells */
     grid-template-areas: "text image" "inv inv";
   }
 
